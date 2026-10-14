@@ -38,7 +38,7 @@ A few settings only take effect after the UI reloads. Forever blocks addons from
 
 ## A frame is in the wrong place
 
-`/eui move`, then right-click the frame to put it back where the layout wants it. `/eui resetlayout` resets every frame.
+`/eui move`, then Shift + right-click the frame to put it back where the layout wants it. `/eui resetlayout` resets every frame.
 
 ## How do I report a problem?
 
@@ -50,4 +50,4 @@ For a problem without an error, `/eui diag copy` gives you the version and setup
 
 ## Who made the layouts and features?
 
-EldoUI is its own addon. A few parts adapt open-source code under their own licenses (What's Training?, Molinari, and Forever Journal), fifteen layouts take their general idea from public community presets, and many features were inspired by well-loved addons. Everyone is credited in [Credits and third-party notices](../../THIRD_PARTY_NOTICES.md).
+EldoUI is its own addon. A few parts adapt open-source code under their own licenses (What's Training?, Molinari, and Forever Journal), fifteen layouts take their general idea from public community presets, and many features were inspired by well-loved addons. Everyone is credited in [Credits and third-party notices](https://github.com/Eldodeldo/EldoUI/blob/main/THIRD_PARTY_NOTICES.md).

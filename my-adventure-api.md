@@ -1,10 +1,10 @@
 # My Adventure API
 
-How a plugin adds to [My Adventure](my-adventure.md), the journal tab of the Journal window. Read the [plugin guide](../PLUGINS.md) first: the same rules apply here.
+How a plugin adds to [My Adventure](my-adventure.md), the journal tab of the Journal window. Read the [plugin guide](https://github.com/Eldodeldo/EldoUI/blob/main/docs/PLUGINS.md) first: the same rules apply here.
 
 - **Show only what the game gives you.** A page, a row, or a moment says what the game reported, nothing more. Never read the combat log, never guess kills, damage, or other hidden numbers, and never store a secret value (`issecretvalue`).
 - **Navigation only.** A button may open a page, the map, or set a waypoint. It never accepts, turns in, queues, invites, buys, casts, or sends anything.
-- **Use the kits.** Pages are built from `E.AdventureKit` and `E.UIKit` (see [DESIGN.md](../../DESIGN.md)), so they follow the style presets, the paper look, and the accent. Never hard-code a color or a font.
+- **Use the kits.** Pages are built from `E.AdventureKit` and `E.UIKit` (see the [plugin guide](https://github.com/Eldodeldo/EldoUI/blob/main/docs/PLUGINS.md)), so they follow the style presets, the paper look, and the accent. Never hard-code a color or a font.
 - **Every option row has a `desc`.**
 
 Everything below hangs off the global `EldoUI` (EldoUI's private table, called `E` here):
@@ -107,7 +107,7 @@ A:AddOptionRows("data", {
 })
 ```
 
-Rows use the normal option row types ([plugin guide](../PLUGINS.md#settings-page)), and every row needs a `desc`. Their `key` is a dotted path into My Adventure's settings (`EldoUI.db.modules.Adventure`), so start yours with your addon's name and treat a missing value as your default. Add the rows at file load: rows added after the page was first built show after the next `/reload`. Settings that belong to your plugin alone go on your own module's page.
+Rows use the normal option row types ([plugin guide](https://github.com/Eldodeldo/EldoUI/blob/main/docs/PLUGINS.md#settings-page)), and every row needs a `desc`. Their `key` is a dotted path into My Adventure's settings (`EldoUI.db.modules.Adventure`), so start yours with your addon's name and treat a missing value as your default. Add the rows at file load: rows added after the page was first built show after the next `/reload`. Settings that belong to your plugin alone go on your own module's page.
 
 ## Addresses: `journal:<kind>:<id>`
 

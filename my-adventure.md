@@ -120,4 +120,4 @@ Plugins can add pages, search results, moments, option rows, row kinds, and data
 
 ## Credits
 
-Parts of the journal model, its event kinds, the goal and reminder rules, the backup merge, the pages' layouts and texts, and the parchment inks are adapted from [Forever Journal](https://www.curseforge.com/wow/addons/forever-journal) by Ugge Zen (MIT License). The list of files is in [THIRD_PARTY_NOTICES.md](../../THIRD_PARTY_NOTICES.md).
+Parts of the journal model, its event kinds, the goal and reminder rules, the backup merge, the pages' layouts and texts, and the parchment inks are adapted from [Forever Journal](https://www.curseforge.com/wow/addons/forever-journal) by Ugge Zen (MIT License). The list of files is in [THIRD_PARTY_NOTICES.md](https://github.com/Eldodeldo/EldoUI/blob/main/THIRD_PARTY_NOTICES.md).

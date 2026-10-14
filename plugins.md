@@ -29,6 +29,6 @@ Plugins follow the same rules as EldoUI: change how things look and where they s
 
 ## Full guide
 
-The plugin API, the plugin record, settings and setup pages, hooks, the version check and a checklist before you publish are in the [plugin guide](../PLUGINS.md).
+The plugin API, the plugin record, settings and setup pages, hooks, the version check and a checklist before you publish are in the [plugin guide](https://github.com/Eldodeldo/EldoUI/blob/main/docs/PLUGINS.md).
 
 In game, `/eui plugins` opens the Plugins page and `/eui plugins list` prints the loaded plugins.

@@ -9,7 +9,7 @@ Your settings are saved in the game's `WTF` folder (`WTF\Account\<account>\Saved
 3. Unzip the new `EldoUI-<version>.zip` into `Interface\AddOns`.
 4. Start the game. `/eui whatsnew` shows what changed.
 
-Releases are listed on the [GitHub releases page](https://github.com/Eldodeldo/EldoUI/releases), and the [changelog](../../CHANGELOG.md) lists what changed in each version.
+Releases are listed on the [GitHub releases page](https://github.com/Eldodeldo/EldoUI/releases), and the [changelog](https://github.com/Eldodeldo/EldoUI/blob/main/CHANGELOG.md) lists what changed in each version.
 
 ## After an update
 
